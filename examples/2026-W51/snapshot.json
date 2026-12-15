@@ -1,0 +1,56 @@
+{
+  "time": "2026-12-14T18:58:49-05:00",
+  "url": "https://github.com/trending?since=weekly",
+  "rows": [
+    [
+      "magnitudedev/magnitude",
+      8800,
+      19634
+    ],
+    [
+      "mksglu/context-mode",
+      3596,
+      40294
+    ],
+    [
+      "langbot-app/LangBot",
+      4981,
+      24750
+    ],
+    [
+      "RinDig/icm-architect",
+      5251,
+      12395
+    ],
+    [
+      "BitterSecurity/Decepticon",
+      3924,
+      13901
+    ],
+    [
+      "jesdga95/basalt",
+      3397,
+      7110
+    ],
+    [
+      "koala73/worldmonitor",
+      2340,
+      94750
+    ],
+    [
+      "stablyai/orca",
+      19830,
+      182864
+    ],
+    [
+      "Niko1221/Strata",
+      9653,
+      63495
+    ],
+    [
+      "PurpleDoubleD/locally-uncensored",
+      3362,
+      9062
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#596878"/></marker></defs>
+<rect width="960" height="470" rx="18" fill="#F2EEE9"/>
+<text x="36" y="52" font-size="22" font-weight="700" fill="#282D32">One weekly issue, start to finish</text>
+<rect x="36" y="92" width="272" height="128" rx="14" fill="#E5E9E9" stroke="#D4D1CC" stroke-width="1.5"/>
+<circle cx="66" cy="126" r="15" fill="#8E5267"/><text x="66" y="131.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<text x="92" y="133" font-size="19" font-weight="700" fill="#282D32">Read the ranking</text>
+<text x="54" y="170" font-size="14.5" fill="#596878">GitHub Trending · This week</text>
+<text x="54" y="196" font-size="14" fill="#626A6B">Top 10 copied exactly → ranking.json</text>
+<rect x="348" y="92" width="272" height="128" rx="14" fill="#E5E9E9" stroke="#D4D1CC" stroke-width="1.5"/>
+<circle cx="378" cy="126" r="15" fill="#8E5267"/><text x="378" y="131.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<text x="404" y="133" font-size="19" font-weight="700" fill="#282D32">Freeze a snapshot</text>
+<text x="366" y="170" font-size="14.5" fill="#596878" font-family="ui-monospace, Menlo, monospace">weekly.py start</text>
+<text x="366" y="196" font-size="14" fill="#626A6B">snapshot.json + empty draft.json</text>
+<rect x="660" y="92" width="272" height="128" rx="14" fill="#E3E7DD" stroke="#D4D1CC" stroke-width="1.5"/>
+<circle cx="690" cy="126" r="15" fill="#8E5267"/><text x="690" y="131.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<text x="716" y="133" font-size="19" font-weight="700" fill="#282D32">Research &amp; write</text>
+<text x="678" y="170" font-size="14.5" fill="#596878">AI agent, using SKILL.md</text>
+<text x="678" y="196" font-size="14" fill="#626A6B">Reads each README, fills draft.json</text>
+<rect x="660" y="296" width="272" height="128" rx="14" fill="#E5E9E9" stroke="#D4D1CC" stroke-width="1.5"/>
+<circle cx="690" cy="330" r="15" fill="#8E5267"/><text x="690" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
+<text x="716" y="337" font-size="19" font-weight="700" fill="#282D32">Build the post</text>
+<text x="678" y="374" font-size="14.5" fill="#596878" font-family="ui-monospace, Menlo, monospace">weekly.py build</text>
+<text x="678" y="400" font-size="14" fill="#626A6B">Checks text, makes 6 images</text>
+<rect x="348" y="296" width="272" height="128" rx="14" fill="#EFE1DD" stroke="#D4D1CC" stroke-width="1.5"/>
+<circle cx="378" cy="330" r="15" fill="#8E5267"/><text x="378" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text>
+<text x="404" y="337" font-size="19" font-weight="700" fill="#282D32">Human review</text>
+<text x="366" y="374" font-size="14.5" fill="#596878">Stops here and waits</text>
+<text x="366" y="400" font-size="14" fill="#626A6B">Images, caption, source list</text>
+<rect x="36" y="296" width="272" height="128" rx="14" fill="#EFE1DD" stroke="#D4D1CC" stroke-width="1.5"/>
+<circle cx="66" cy="330" r="15" fill="#8E5267"/><text x="66" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">6</text>
+<text x="92" y="337" font-size="19" font-weight="700" fill="#282D32">Publish</text>
+<text x="54" y="374" font-size="14.5" fill="#596878">Only after a separate OK</text>
+<text x="54" y="400" font-size="14" fill="#626A6B">Upload to Xiaohongshu</text>
+<path d="M312 156.0 H342" stroke="#596878" stroke-width="2" marker-end="url(#a)"/>
+<path d="M624 156.0 H654" stroke="#596878" stroke-width="2" marker-end="url(#a)"/>
+<path d="M796.0 224 V290" stroke="#596878" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M656 360.0 H626" stroke="#596878" stroke-width="2" marker-end="url(#a)"/>
+<path d="M344 360.0 H314" stroke="#A5586A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="36" y="436" width="16" height="16" rx="4" fill="#E5E9E9" stroke="#D4D1CC"/><text x="60" y="449" font-size="14" fill="#626A6B">Script</text>
+<rect x="130" y="436" width="16" height="16" rx="4" fill="#E3E7DD" stroke="#D4D1CC"/><text x="154" y="449" font-size="14" fill="#626A6B">AI agent</text>
+<rect x="242" y="436" width="16" height="16" rx="4" fill="#EFE1DD" stroke="#D4D1CC"/><text x="266" y="449" font-size="14" fill="#626A6B">You</text>
+</svg>

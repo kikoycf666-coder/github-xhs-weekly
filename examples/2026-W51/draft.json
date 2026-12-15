@@ -1,0 +1,188 @@
+{
+  "title": "本周 GitHub：本地跑大模型扎堆",
+  "intro": "本周 GitHub 周榜前十里，有四个项目都在做同一件事：让大模型在你自己的电脑上跑起来。另外还有省上下文的插件、聊天机器人平台和全球局势面板。",
+  "deck": "四个项目都在让大模型跑上你的电脑",
+  "projects": [
+    {
+      "owner": "magnitudedev/magnitude",
+      "name": "Magnitude",
+      "cover_line": "把大模型拆到显卡、内存和硬盘上一起跑",
+      "hook": "显存不够，也想在自己电脑上跑大模型？",
+      "body": "多数大模型是稀疏 MoE，每个词只用到约 5% 的专家。\nMagnitude 把模型分到显存、内存和 SSD 上。",
+      "flow": [
+        "下载 GGUF 模型",
+        "本机自动调优"
+      ],
+      "icon": 6,
+      "note": "支持 Apple 芯片、各家显卡或纯 CPU；\n显存至少要放下当前用到的专家。",
+      "caption": "开源推理引擎，把模型分到显卡、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型，一键连接 Codex、Claude Code 等编程助手。",
+      "evidence": "README 的 Why Magnitude 和 FAQ：约 5% 专家激活、分层存放、硬件要求。性能数字来自项目方基准，未亲测。",
+      "sources": [
+        "https://github.com/magnitudedev/magnitude/blob/HEAD/README.md"
+      ]
+    },
+    {
+      "owner": "mksglu/context-mode",
+      "name": "Context Mode",
+      "cover_line": "让编程助手少吃工具输出，省下上下文",
+      "hook": "AI 助手读一堆日志，上下文就满了？",
+      "body": "它把命令输出放进本地沙盒和 SQLite 索引，\n助手需要哪一段才取哪一段。",
+      "flow": [
+        "跑命令得到长输出",
+        "只回传需要的"
+      ],
+      "icon": 7,
+      "note": "作者基准：10 KB 以上的输出，回复中位数小 99.4%；\n许可证是 source-available，不是常见开源协议。",
+      "caption": "给 11 种编程助手用的本地插件，把工具输出留在本机索引里，只把需要的部分交给助手。",
+      "evidence": "README 的 Why 与 Benchmarks；99.4% 是作者 2026-11-01 基准的中位数。GitHub 许可证字段为 NOASSERTION。",
+      "sources": [
+        "https://github.com/mksglu/context-mode/blob/HEAD/README.md"
+      ]
+    },
+    {
+      "owner": "langbot-app/LangBot",
+      "name": "LangBot",
+      "cover_line": "把 AI 助手接进 QQ、微信、飞书等聊天软件",
+      "hook": "群里总有人问同样的问题？",
+      "body": "把社区文档放进知识库，新人在群里提问时，\n机器人按文档回答。",
+      "flow": [
+        "群里有人提问",
+        "按文档回复"
+      ],
+      "icon": 9,
+      "note": "支持 Discord、Telegram、企业微信、钉钉等；\n可以直接接已有的 Dify 或 n8n 流程。",
+      "caption": "开源聊天机器人平台，把 AI 助手放进各种聊天软件里，用来答疑、管群和跑定时流程。",
+      "evidence": "README 的 What LangBot Can Do 与 Supported Chat Apps。云端版有免费额度，具体额度未核实。",
+      "sources": [
+        "https://github.com/langbot-app/LangBot/blob/HEAD/README.md"
+      ]
+    },
+    {
+      "owner": "RinDig/icm-architect",
+      "name": "icm-architect",
+      "cover_line": "用文件夹结构给 AI 助手搭工作流",
+      "hook": "不写编排代码，能让 AI 按步骤干活吗？",
+      "body": "编号文件夹表示先后顺序，Markdown 文件记录状态，\n每一步结束都有一次检查。",
+      "flow": [
+        "描述你的流程",
+        "生成工作区"
+      ],
+      "icon": 1,
+      "note": "是一个 Agent Skill，可以装进 Codex、Claude Code、\nGemini CLI 等；方法来自论文 ICM。",
+      "caption": "一个 Agent Skill：把你描述的流程或已有文件夹，整理成 AI 助手能按顺序读懂的工作区。",
+      "evidence": "README 全文（48 行）及其引用的 arXiv 2603.16021。未实际运行。",
+      "sources": [
+        "https://github.com/RinDig/icm-architect/blob/HEAD/README.md",
+        "https://arxiv.org/abs/2603.16021"
+      ]
+    },
+    {
+      "owner": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "cover_line": "给红队演练用的自主渗透测试智能体",
+      "hook": "安全团队的模拟攻击，能交给 AI 吗？",
+      "body": "网页工作台把终端、浏览器、Ghidra 和 BloodHound\n放在一起，可以看着智能体实时操作。",
+      "flow": [
+        "设定演练目标",
+        "智能体测试"
+      ],
+      "icon": 6,
+      "note": "只能用于获得授权的测试；需要 Docker，\n项目正在整体改写成 Rust。",
+      "caption": "面向红队的自主渗透测试智能体，用 Docker 在本机启动整套工具。仅限获得授权的安全测试。",
+      "evidence": "README 的项目状态、Self-hosted web workspace 与 Install。网页工作台标注为即将推出。",
+      "sources": [
+        "https://github.com/BitterSecurity/Decepticon/blob/HEAD/README.md"
+      ]
+    },
+    {
+      "owner": "jesdga95/basalt",
+      "name": "Basalt",
+      "cover_line": "专为 NVIDIA Blackwell 显卡优化的本地推理",
+      "hook": "手上有 RTX 50 系显卡或 DGX Spark？",
+      "body": "放不进显存的 MoE 专家放到内存里，\n服务端兼容 OpenAI 和 Anthropic 的 API。",
+      "flow": [
+        "选择模型",
+        "本地 API"
+      ],
+      "icon": 6,
+      "note": "只支持 Blackwell 架构；Linux 预编译包\n不能直接在 Ubuntu 22.04 上运行。",
+      "caption": "只为 NVIDIA Blackwell 显卡做的本地大模型推理引擎，显存放不下的部分放进内存。",
+      "evidence": "README 的简介与 Requirements（sm_120 / sm_121、glibc 2.38）。RTX 50 系为 sm_120 属公开规格。",
+      "sources": [
+        "https://github.com/jesdga95/basalt/blob/HEAD/README.md"
+      ]
+    },
+    {
+      "owner": "koala73/worldmonitor",
+      "name": "World Monitor",
+      "cover_line": "实时看全球新闻、冲突和市场的监控面板",
+      "hook": "想在一个页面看全球局势和市场？",
+      "body": "新闻由 AI 汇总成简报，3D 地球上叠加冲突、\n航运要道和市场数据。",
+      "flow": [
+        "打开网页或终端",
+        "看实时面板"
+      ],
+      "icon": 7,
+      "note": "终端版 npx worldmonitor 不需要 API key；\n代码是 AGPL-3.0，fork 不能冒充官方站。",
+      "caption": "开源的全球局势面板，有网页、桌面、终端和 MCP 多种用法，把新闻、冲突和市场放在一起看。",
+      "evidence": "README 的 Ways to Use It、What It Does 与命名说明。数据来源准确性未核实。",
+      "sources": [
+        "https://github.com/koala73/worldmonitor/blob/HEAD/README.md"
+      ]
+    },
+    {
+      "owner": "stablyai/orca",
+      "name": "Orca",
+      "cover_line": "在 Slack 里派活，AI 交回一个测试过的 PR",
+      "hook": "不在电脑前，也能让 AI 帮你修 bug？",
+      "body": "在 Slack、Linear 或 GitHub 让机器人修 bug，\n它用你自己的 Claude Code 或 Codex 干活。",
+      "flow": [
+        "在 Slack 提需求",
+        "收到 PR"
+      ],
+      "icon": 2,
+      "note": "大任务会拆给多个子智能体并行做，\n电脑休眠时也能在远程服务器上继续。",
+      "caption": "一个管理多个 AI 编程助手的开源 IDE，可以从 Slack 或手机派任务，用的是你自己的订阅。",
+      "evidence": "README 的 Features：Orca Bots、Orchestrate Agents、Run Anywhere、Mobile App。未实测。",
+      "sources": [
+        "https://github.com/stablyai/orca/blob/HEAD/README.md"
+      ]
+    },
+    {
+      "owner": "Niko1221/Strata",
+      "name": "Strata",
+      "cover_line": "一键安装，在普通电脑上跑大模型",
+      "hook": "6 GB 显卡也能起步跑 35B 模型？",
+      "body": "按显存大小提供模型包，比如 Qwen4-35B-A3B\n有给 12、24、32 GiB 显卡的版本。",
+      "flow": [
+        "选择模型包",
+        "一键安装"
+      ],
+      "icon": 6,
+      "note": "支持 Windows、Linux 和 Mac；6 GiB 显卡或 16 GiB\n的 Mac 能启动，内存越大越快。",
+      "caption": "面向普通电脑的大模型推理引擎，一键安装，按你的显存挑合适的模型包。",
+      "evidence": "README 的 Models 表格：每个包可在 6 GiB 显卡或 16 GiB Mac 上启动。速度未核实。",
+      "sources": [
+        "https://github.com/Niko1221/Strata/blob/HEAD/README.md"
+      ]
+    },
+    {
+      "owner": "PurpleDoubleD/locally-uncensored",
+      "name": "Locally Uncensored",
+      "cover_line": "聊天、生图、视频和编程助手装在一个应用里",
+      "hook": "不会用终端，也想在本地玩 AI？",
+      "body": "安装向导会找已有的 AI 引擎，没有就一键装上；\n模型管理器会标出哪些适合你的电脑。",
+      "flow": [
+        "安装并选模型",
+        "聊天和生图"
+      ],
+      "icon": 3,
+      "note": "聊天 8 GB 内存就能跑，生图建议 6–8 GB 显存；\n代码是 AGPL-3.0，云端算力另收费。",
+      "caption": "本地 AI 桌面应用，把聊天、生图、视频和编程助手放在一个窗口里，不需要终端和 Docker。",
+      "evidence": "README 的 In short、Download 与 Three steps。硬件要求为项目方说明。",
+      "sources": [
+        "https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/README.md"
+      ]
+    }
+  ]
+}

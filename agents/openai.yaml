@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub 周榜 · 小红书"
+  short_description: "核查 GitHub 周榜前十，制作六页莫兰迪图文、发布文案与来源清单"
+  default_prompt: "用 $github-xhs-weekly 做本周 GitHub 周榜，出稿后等我确认。"
