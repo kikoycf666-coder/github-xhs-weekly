@@ -11,7 +11,7 @@
 
 ![示例一期的六张图](examples/2026-W51/release/contact_sheet.png)
 
-*示例：用 2026-12-14 的真实周榜做的一期，只是示例，没有发布。[英文翻译](examples/2026-W51/post-en.md)*
+*示例：用 2026-12-14 的真实周榜做的一期，只是示例，没有发布。另有[英文版图片](examples/2026-W51/release-en/contact_sheet.png)和[英文配文](examples/2026-W51/post-en.md)。*
 
 ## 流程
 
@@ -32,7 +32,7 @@
 | [`scripts/weekly.py`](scripts/weekly.py) | `start` 固定榜单，`build` 检查稿件并生成成品 |
 | [`scripts/layout.py`](scripts/layout.py) | 绘制六页图片 |
 | [`agents/openai.yaml`](agents/openai.yaml) | Codex 类助手用的名称和默认提示 |
-| [`examples/2026-W51/`](examples/2026-W51/) | 完整的示例一期：榜单、快照、稿件和生成的图片 |
+| [`examples/2026-W51/`](examples/2026-W51/) | 完整的示例一期：榜单、快照、稿件、生成的图片，以及英文版图片 |
 
 ## 使用方法
 
@@ -54,3 +54,8 @@ python3 workflows/github-xhs-weekly/scripts/weekly.py build work/weekly/2026-W51
 - 只写项目自己的资料里能找到的内容。数字保留来源和测试条件，不把项目方的说法写成账号主的亲身体验。
 - 定时运行只生成本地草稿，不打开小红书、不上传、不发布。
 - GitHub Trending 一周内会变化，所以每期都记录了查看时间。
+- 这套流程做的是中文帖子。示例里的英文版图片用同一套版式画出，方便看懂每一页写了什么。
+
+## 许可证
+
+MIT，见 [LICENSE](LICENSE)。

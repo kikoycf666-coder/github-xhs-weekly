@@ -4,7 +4,9 @@ This is an English translation of one issue that the workflow produced. The rank
 
 On Xiaohongshu, a post is a set of images that readers swipe through, plus a title and a caption. This issue has 6 images: a cover with the whole top 10, then 5 pages with 2 projects each.
 
-![All six images of the example issue](release/contact_sheet.png)
+![All six images of the example issue, in English](release-en/contact_sheet.png)
+
+The images above are an English version drawn with the same layout. The real post is in Chinese: [Chinese images](release/contact_sheet.png).
 
 ## Title
 
@@ -35,7 +37,7 @@ The images follow the original GitHub Trending order, and the number on the righ
 
 ## One project card, translated
 
-Each project card has the same parts. Here is project 1 from image 2:
+Each project card has the same parts. Here is project 1 from image 2, as it reads in the Chinese post:
 
 | Part | Text on the card |
 | --- | --- |

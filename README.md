@@ -9,9 +9,9 @@ An AI agent skill that turns each week's top 10 on [GitHub Trending](https://git
 
 Each issue has six images, a caption and a list of the sources behind every claim. The agent writes in Chinese for readers who like trying new tools. It stops for your review and never publishes on its own.
 
-![The six images of an example issue](examples/2026-W51/release/contact_sheet.png)
+![The six images of an example issue, in English](examples/2026-W51/release-en/contact_sheet.png)
 
-*An example issue made from the real ranking on 2026-12-14. [Read it in English](examples/2026-W51/post-en.md). It was made as an example and was not posted.*
+*An example issue made from the real ranking on 2026-12-14, shown here in English. The real post is in Chinese: [see the Chinese images](examples/2026-W51/release/contact_sheet.png) and [the full caption in English](examples/2026-W51/post-en.md). It was made as an example and was not posted.*
 
 ## How it works
 
@@ -32,7 +32,7 @@ Each issue has six images, a caption and a list of the sources behind every clai
 | [`scripts/weekly.py`](scripts/weekly.py) | `start` freezes the ranking, `build` checks the draft and makes the release |
 | [`scripts/layout.py`](scripts/layout.py) | Draws the six pages |
 | [`agents/openai.yaml`](agents/openai.yaml) | Name and default prompt for Codex-style agents |
-| [`examples/2026-W51/`](examples/2026-W51/) | A full example issue: ranking, snapshot, draft and the built images |
+| [`examples/2026-W51/`](examples/2026-W51/) | A full example issue: ranking, snapshot, draft, the built images, and an English version of the images |
 
 ## Use it
 
@@ -54,3 +54,8 @@ python3 workflows/github-xhs-weekly/scripts/weekly.py build work/weekly/2026-W51
 - The agent writes only what it can find in a project's own materials. Numbers keep their source and test conditions, and claims are never written as the account owner's own experience.
 - Scheduled runs only make a local draft. They don't open Xiaohongshu, upload or publish.
 - GitHub Trending changes during the week, so every issue records the time it was read.
+- The workflow makes Chinese posts. The English images in the example were drawn with the same layout to show what each page says.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
